@@ -2,7 +2,6 @@
 
 An AI-powered web application that analyzes customer reviews of local businesses and generates concise summaries, pros, and cons using LLMs.
 
----
 
 ##  Features
 
@@ -13,7 +12,6 @@ An AI-powered web application that analyzes customer reviews of local businesses
 -  Sentiment analysis (positive vs negative)  
 -  Full-stack app (React + Flask)  
 
----
 
 ##  Project Structure
 
@@ -42,7 +40,7 @@ project-root/
 └── README.md
 ```
 
----
+
 
 ##  Setup Instructions
 
@@ -53,7 +51,7 @@ git clone https://github.com/your-username/Local_Business_Review_Summariser.git
 cd Local_Business_Review_Summariser
 ```
 
----
+
 
 ##  Backend Setup (Flask)
 
@@ -90,7 +88,7 @@ python app/app.py
  Backend runs at:  
 http://127.0.0.1:5000
 
----
+
 
 ##  Frontend Setup (React)
 
@@ -103,7 +101,7 @@ npm start
  Frontend runs at:  
 http://localhost:3000
 
----
+
 
 ##  How It Works
 
@@ -116,7 +114,7 @@ http://localhost:3000
 4. Preprocessing + sentiment analysis  
 5. LLM generates final summary  
 
----
+
 
 ##  Tech Stack
 
@@ -126,7 +124,6 @@ http://localhost:3000
 - Data Processing: Pandas, NLTK  
 - Fuzzy Matching: RapidFuzz  
 
----
 
 
 ##  Example Queries
@@ -136,4 +133,3 @@ http://localhost:3000
 - Compare K Soul Chicken vs Rowdy Rooster  
 - Reviews of restaurants in Dallas  
 
----
